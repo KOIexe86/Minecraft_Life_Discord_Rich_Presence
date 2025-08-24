@@ -1,0 +1,4 @@
+python
+pyautogui
+pypresence
+Pillow
